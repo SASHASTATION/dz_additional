@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+mlruns/
+mlartifacts/
+*.db
+catboost_info/
+feature_store/data/
+.dvc/cache/
+.dvc/tmp/
+dvc_pipeline/data/

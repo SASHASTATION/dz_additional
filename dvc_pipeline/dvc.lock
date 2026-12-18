@@ -1,0 +1,27 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python ../scripts/prepare_data.py
+    deps:
+    - path: ../scripts/prepare_data.py
+      hash: md5
+      md5: 2f00ad8c99a187dbcd3840d165be8220
+      size: 3580
+    params:
+      params.yaml:
+        demo.n_orders: 3000
+        split.random_seed: 42
+        split.test_cutoff_date: '2018-01-01'
+    outs:
+    - path: data/customer_features.parquet
+      hash: md5
+      md5: 4c7f03782a4641046a45e21ba7648d23
+      size: 83952
+    - path: data/test_fraud.parquet
+      hash: md5
+      md5: 3ca42a0b59802cafbe9a92824112b3ca
+      size: 55006
+    - path: data/train_fraud.parquet
+      hash: md5
+      md5: e07b035ee032535f8e47971095fba954
+      size: 119856

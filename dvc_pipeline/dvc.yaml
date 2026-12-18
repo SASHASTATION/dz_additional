@@ -1,0 +1,13 @@
+stages:
+  preprocess:
+    cmd: python ../scripts/prepare_data.py
+    deps:
+      - ../scripts/prepare_data.py
+    params:
+      - split.random_seed
+      - split.test_cutoff_date
+      - demo.n_orders
+    outs:
+      - data/train_fraud.parquet
+      - data/test_fraud.parquet
+      - data/customer_features.parquet

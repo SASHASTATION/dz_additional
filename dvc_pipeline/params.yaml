@@ -1,0 +1,5 @@
+split:
+  random_seed: 42
+  test_cutoff_date: '2018-01-01'
+demo:
+  n_orders: 3000
